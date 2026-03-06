@@ -1,0 +1,365 @@
+[
+  {
+    "title": "The Birth of Prophet Muhammad ﷺ",
+    "subtitle": "The blessed beginning",
+    "category": "seerah",
+    "era": "Pre-Islamic Arabia",
+    "order": 1,
+    "estimatedReadingTime": 7,
+    "sections": [
+      {
+        "type": "character",
+        "name": "Prophet Muhammad ﷺ",
+        "description": "The final messenger of Allah, born in Makkah in the Year of the Elephant (570 CE). He is the seal of all prophets and a mercy to all of mankind.",
+        "imageUrl": ""
+      },
+      {
+        "type": "story",
+        "paragraphs": [
+          "In the city of Makkah, in the year known as the Year of the Elephant, a child was born who would change the world forever. His name was Muhammad ibn Abdullah, and he was born into the noble tribe of Quraysh.",
+          "His father, Abdullah, had passed away before Muhammad ﷺ was born, leaving him an orphan from birth. His mother, Aminah bint Wahb, cared for him with deep love and tenderness.",
+          "According to tradition, on the night of his birth, great signs appeared — a light that illuminated the palaces of Syria, and a sense of peace that settled over the land. His grandfather, Abdul Muttalib, took him to the Kaaba and gave him the name Muhammad, meaning 'the praised one.'",
+          "As was the custom of noble Arab families, young Muhammad ﷺ was sent to the desert to be raised by a wet nurse. He was taken in by Halimah al-Sa'diyah, who noticed that blessings seemed to follow the child wherever he went."
+        ]
+      },
+      {
+        "type": "keyFacts",
+        "facts": [
+          "Born in Makkah in 570 CE — the Year of the Elephant",
+          "His father Abdullah died before he was born",
+          "His mother was Aminah bint Wahb",
+          "His grandfather Abdul Muttalib named him Muhammad",
+          "Raised in the desert by his wet nurse Halimah al-Sa'diyah",
+          "He was of the noble Quraysh tribe, from the clan of Banu Hashim"
+        ]
+      },
+      {
+        "type": "quiz",
+        "questions": [
+          {
+            "question": "In what year was Prophet Muhammad ﷺ born?",
+            "options": ["550 CE", "570 CE", "610 CE", "632 CE"],
+            "answerIndex": 1
+          },
+          {
+            "question": "What was the name of Prophet Muhammad's ﷺ mother?",
+            "options": ["Khadijah", "Fatimah", "Aminah", "Halimah"],
+            "answerIndex": 2
+          },
+          {
+            "question": "Who was the wet nurse that raised the Prophet ﷺ in the desert?",
+            "options": ["Sumayyah", "Halimah al-Sa'diyah", "Aminah", "Ruqayyah"],
+            "answerIndex": 1
+          },
+          {
+            "question": "What does the name 'Muhammad' mean?",
+            "options": ["The strong one", "The wise one", "The praised one", "The patient one"],
+            "answerIndex": 2
+          }
+        ]
+      },
+      {
+        "type": "lessons",
+        "points": [
+          "Allah prepares His messengers from birth — even trials like being an orphan were part of a greater plan.",
+          "The name Muhammad, meaning 'the praised one', reflects his character and his status with Allah.",
+          "Blessings follow those who are close to Allah — even Halimah's household prospered when she cared for the Prophet ﷺ.",
+          "Honor and noble lineage are valued in Islam, and Prophet Muhammad ﷺ came from the most honorable family."
+        ]
+      }
+    ]
+  },
+
+  {
+    "title": "Prophet Ibrahim ﷺ and the Idol Smashers",
+    "subtitle": "Standing alone for the truth",
+    "category": "prophets",
+    "era": "Ancient Times",
+    "order": 1,
+    "estimatedReadingTime": 6,
+    "sections": [
+      {
+        "type": "character",
+        "name": "Prophet Ibrahim ﷺ",
+        "description": "Known as Khalilullah — the Friend of Allah. He was a man of unwavering conviction who stood against the idol-worship of his entire people, including his own father.",
+        "imageUrl": ""
+      },
+      {
+        "type": "story",
+        "paragraphs": [
+          "Long ago, in the land of Babylon, the people worshipped idols made of stone and wood. They believed these statues could help them, harm them, and answer their prayers. Ibrahim ﷺ, even as a young man, could not accept this.",
+          "One day, when the people left for a festival, Ibrahim ﷺ entered the temple of idols. He looked around at the statues — big and small — and then, with an axe, he smashed them all. He left only the largest one standing and placed the axe around its neck.",
+          "When the people returned, they were furious. 'Who has done this to our gods?' they demanded. Someone said, 'We heard a young man speak against them — his name is Ibrahim.'",
+          "They brought Ibrahim ﷺ before them. 'Was it you who did this?' they asked. He replied calmly, 'Ask the big one — he has the axe around his neck. If they can speak, ask them.'",
+          "The people fell silent. They knew their idols could not speak, see, or hear. For a moment, they felt the truth — but then their pride returned. They decided to throw Ibrahim ﷺ into a massive fire.",
+          "But Allah commanded: 'O fire, be cool and safe for Ibrahim.' The fire obeyed its Creator, and Ibrahim ﷺ walked out unharmed. This was one of the greatest miracles in the history of the prophets."
+        ]
+      },
+      {
+        "type": "keyFacts",
+        "facts": [
+          "Ibrahim ﷺ is known as Khalilullah — the Friend of Allah",
+          "He lived in ancient Babylon where idol-worship was widespread",
+          "He smashed the idols to expose the foolishness of worshipping them",
+          "He was thrown into a fire but Allah made it cool and safe for him",
+          "His story is mentioned many times in the Quran",
+          "He is considered the father of many prophets, including Ismail and Ishaq"
+        ]
+      },
+      {
+        "type": "quiz",
+        "questions": [
+          {
+            "question": "What title is Prophet Ibrahim ﷺ known by?",
+            "options": ["Sayfullah", "Khalilullah", "Ruhullah", "Habibullah"],
+            "answerIndex": 1
+          },
+          {
+            "question": "Why did Ibrahim ﷺ smash the idols?",
+            "options": [
+              "He was angry at the people",
+              "To prove that idols cannot help or harm",
+              "To steal gold from the temple",
+              "Because the king ordered him to"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "question": "What happened when Ibrahim ﷺ was thrown into the fire?",
+            "options": [
+              "He was severely burned",
+              "He escaped before entering",
+              "Allah made the fire cool and safe for him",
+              "An angel carried him away"
+            ],
+            "answerIndex": 2
+          }
+        ]
+      },
+      {
+        "type": "lessons",
+        "points": [
+          "True courage means standing for the truth even when everyone around you is against you.",
+          "Idols — whether made of stone or of status, money, or fame — can never truly help us. Only Allah can.",
+          "Allah protects those who stand for His truth. The fire could not harm Ibrahim ﷺ.",
+          "Using wisdom and logic, as Ibrahim ﷺ did with the broken idols, is a powerful way to invite people to truth."
+        ]
+      }
+    ]
+  },
+
+  {
+    "title": "Abu Bakr As-Siddiq: The Truthful Companion",
+    "subtitle": "The first man to believe",
+    "category": "sahabah",
+    "era": "Early Islam",
+    "order": 1,
+    "estimatedReadingTime": 6,
+    "sections": [
+      {
+        "type": "character",
+        "name": "Abu Bakr As-Siddiq رضي الله عنه",
+        "description": "The closest companion of Prophet Muhammad ﷺ, the first adult male to accept Islam, and the first Khalifah of the Muslims. His title 'As-Siddiq' means 'The Truthful One.'",
+        "imageUrl": ""
+      },
+      {
+        "type": "story",
+        "paragraphs": [
+          "Among all the companions of the Prophet Muhammad ﷺ, none was closer or more beloved than Abu Bakr. He was a successful merchant, known for his honesty, gentleness, and wisdom long before Islam came.",
+          "When the Prophet ﷺ first received revelation and began sharing the message of Islam, most people rejected him. But Abu Bakr — without hesitation — believed. The Prophet ﷺ later said that he never invited anyone to Islam who did not hesitate or delay, except Abu Bakr.",
+          "His title 'As-Siddiq' — The Truthful One — was earned on a memorable occasion. When the Prophet ﷺ told the people about the Night Journey (Isra wal Miraj), many mocked him. Abu Bakr was told about it and immediately said: 'If he said it, then I believe it.' He believed without needing proof.",
+          "Abu Bakr spent his own wealth to free enslaved Muslims who were being tortured for their faith. Among those he freed was Bilal ibn Rabah, who would become the first muezzin of Islam.",
+          "During the Hijrah — the migration to Madinah — the Prophet ﷺ chose Abu Bakr as his sole companion for the dangerous journey. They hid in the Cave of Thawr for three days, surrounded by enemies searching for them.",
+          "After the Prophet ﷺ passed away, Abu Bakr became the first Khalifah. He led the Muslim community through its most difficult early tests with wisdom, steadiness, and deep faith."
+        ]
+      },
+      {
+        "type": "keyFacts",
+        "facts": [
+          "First adult male to accept Islam",
+          "Title: As-Siddiq (The Truthful One)",
+          "Freed many enslaved Muslims including Bilal ibn Rabah",
+          "Sole companion of the Prophet ﷺ during the Hijrah",
+          "Hid with the Prophet in the Cave of Thawr for 3 days",
+          "Became the first Khalifah (successor) after the Prophet ﷺ"
+        ]
+      },
+      {
+        "type": "quiz",
+        "questions": [
+          {
+            "question": "What does the title 'As-Siddiq' mean?",
+            "options": ["The Brave", "The Truthful One", "The Generous", "The Patient"],
+            "answerIndex": 1
+          },
+          {
+            "question": "Which companion did Abu Bakr purchase and free from slavery?",
+            "options": ["Salman al-Farsi", "Ammar ibn Yasir", "Bilal ibn Rabah", "Suhayb ar-Rumi"],
+            "answerIndex": 2
+          },
+          {
+            "question": "How many days did Abu Bakr and the Prophet ﷺ hide in the Cave of Thawr?",
+            "options": ["1", "2", "3", "7"],
+            "answerIndex": 2
+          },
+          {
+            "question": "What role did Abu Bakr take after the Prophet ﷺ passed away?",
+            "options": ["He returned to trading", "He became the first Khalifah", "He led the army", "He moved to Makkah"],
+            "answerIndex": 1
+          }
+        ]
+      },
+      {
+        "type": "lessons",
+        "points": [
+          "True belief doesn't always need proof — Abu Bakr's trust in the Prophet ﷺ was a sign of pure faith.",
+          "Spending wealth for the sake of Allah and to relieve oppression is a noble act.",
+          "A true friend stands with you even in the most dangerous moments.",
+          "Leadership in Islam is about serving the community with wisdom and humility."
+        ]
+      }
+    ]
+  },
+
+  {
+    "title": "The Five Pillars of Islam",
+    "subtitle": "The foundation of a Muslim's life",
+    "category": "islamic_facts",
+    "era": "Timeless",
+    "order": 1,
+    "estimatedReadingTime": 5,
+    "sections": [
+      {
+        "type": "story",
+        "paragraphs": [
+          "Islam is built upon five fundamental practices known as the Five Pillars. These pillars are the core acts of worship that structure a Muslim's relationship with Allah and with the wider community.",
+          "The Prophet Muhammad ﷺ said: 'Islam is built upon five things.' These five form the daily and annual rhythm of Muslim life — from the words on one's lips to the journey of a lifetime."
+        ]
+      },
+      {
+        "type": "keyFacts",
+        "facts": [
+          "1. Shahada — Bearing witness that there is no god but Allah and that Muhammad ﷺ is His messenger",
+          "2. Salah — Performing the five daily prayers at their appointed times",
+          "3. Zakah — Giving 2.5% of one's saved wealth to those in need every year",
+          "4. Sawm — Fasting during the month of Ramadan from dawn to sunset",
+          "5. Hajj — Making the pilgrimage to Makkah at least once in a lifetime, if able"
+        ]
+      },
+      {
+        "type": "quiz",
+        "questions": [
+          {
+            "question": "How many pillars is Islam built upon?",
+            "options": ["3", "4", "5", "6"],
+            "answerIndex": 2
+          },
+          {
+            "question": "What is the Shahada?",
+            "options": [
+              "The annual pilgrimage to Makkah",
+              "The declaration of faith in Allah and His messenger",
+              "The act of fasting in Ramadan",
+              "The giving of charity"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "question": "What percentage of saved wealth is given as Zakah?",
+            "options": ["1%", "2.5%", "5%", "10%"],
+            "answerIndex": 1
+          },
+          {
+            "question": "During which month do Muslims fast?",
+            "options": ["Muharram", "Shawwal", "Ramadan", "Dhul Hijjah"],
+            "answerIndex": 2
+          }
+        ]
+      },
+      {
+        "type": "lessons",
+        "points": [
+          "The pillars are not burdens — they are structures that bring a Muslim closer to Allah and give life meaning.",
+          "Salah (prayer) done five times a day keeps a believer connected to their Creator throughout the day.",
+          "Zakah purifies wealth and builds solidarity between the rich and the poor in the Muslim community.",
+          "Hajj is a powerful reminder that all Muslims — regardless of race or status — are equal before Allah."
+        ]
+      }
+    ]
+  },
+
+  {
+    "title": "Hadith: The Importance of Intention (Niyyah)",
+    "subtitle": "Actions are judged by their intentions",
+    "category": "hadith",
+    "era": "Timeless",
+    "order": 1,
+    "estimatedReadingTime": 5,
+    "sections": [
+      {
+        "type": "story",
+        "paragraphs": [
+          "One of the most important hadith in all of Islam is a short but profound statement narrated by Umar ibn Al-Khattab رضي الله عنه. It teaches us something fundamental about how Islam views our actions.",
+          "The Prophet Muhammad ﷺ said: 'Actions are judged by intentions, and every person will get what they intended.' This hadith is considered so central that many Islamic scholars say it represents one-third or even one-quarter of all Islamic knowledge.",
+          "This means that the same action — giving money to someone in need — can be an act of worship if done for Allah's sake, or an act of showing off if done to impress people. The outer action is the same; what differs is the heart.",
+          "This principle applies to everything in life. Even ordinary acts like eating, sleeping, or working become acts of worship when done with the right intention — to take care of oneself in order to worship Allah and serve others."
+        ]
+      },
+      {
+        "type": "keyFacts",
+        "facts": [
+          "Hadith narrated by Umar ibn Al-Khattab رضي الله عنه",
+          "Full text: 'Actions are judged by intentions, and every person will get what they intended'",
+          "Found in Sahih Al-Bukhari and Sahih Muslim — the two most authentic hadith collections",
+          "Many scholars say this single hadith represents a third of all Islamic knowledge",
+          "Niyyah (intention) must be present in the heart — it does not need to be spoken aloud for most acts of worship",
+          "Even everyday actions become worship with the right intention"
+        ]
+      },
+      {
+        "type": "quiz",
+        "questions": [
+          {
+            "question": "Who narrated the hadith about intentions?",
+            "options": ["Abu Hurairah", "Ali ibn Abi Talib", "Umar ibn Al-Khattab", "Ibn Masud"],
+            "answerIndex": 2
+          },
+          {
+            "question": "What does 'Niyyah' mean?",
+            "options": ["Prayer", "Intention", "Charity", "Patience"],
+            "answerIndex": 1
+          },
+          {
+            "question": "In which books is this hadith found?",
+            "options": [
+              "Sunan Abu Dawud and Tirmidhi",
+              "Sahih Al-Bukhari and Sahih Muslim",
+              "Muwatta of Imam Malik",
+              "Musnad of Imam Ahmad"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "question": "Can an ordinary daily action like eating become an act of worship?",
+            "options": [
+              "No, only formal prayers count",
+              "Yes, with the right intention",
+              "Only if you recite Quran while eating",
+              "Only during Ramadan"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      },
+      {
+        "type": "lessons",
+        "points": [
+          "Islam cares not just about what you do, but why you do it. The heart matters as much as the action.",
+          "Purifying your intention before any act of worship increases its reward with Allah.",
+          "Showing off (riya) — doing good deeds to impress people — nullifies the reward of an action.",
+          "With a sincere intention, your entire day — work, study, family time — can become an act of worship."
+        ]
+      }
+    ]
+  }
+]
