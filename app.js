@@ -19,6 +19,7 @@ app.use('/chapters', require('./routes/chapters'));
 app.use('/quiz', require('./routes/quiz'));
 app.use('/progress', require('./routes/progress'));
 app.use("/api/islamic", require("./routes/islamic"));
+app.use("/", require("./routes/ibadah"));
 // Health check
 app.get('/', (req, res) => {
   res.json({ message: 'Islamic Learning Platform API is running' });

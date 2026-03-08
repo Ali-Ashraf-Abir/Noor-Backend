@@ -13,12 +13,39 @@ const getChapters = async (req, res) => {
       .select('-sections')
       .sort({ category: 1, order: 1 });
 
-    res.json({ success: true, count: chapters.length, chapters });
+    // Build a set of completed chapter IDs for the requesting user
+    let completedIds = new Set();
+    if (req.user) {
+      const user = await User.findById(req.user.id).select('completedChapters');
+      completedIds = new Set(user.completedChapters.map(id => id.toString()));
+    }
+
+    // Group chapters by category and mark locked status
+    // A chapter is unlocked if: it's order 0/1 (first in category), OR the previous chapter is completed
+    const categoryMap = {};
+    for (const ch of chapters) {
+      if (!categoryMap[ch.category]) categoryMap[ch.category] = [];
+      categoryMap[ch.category].push(ch);
+    }
+
+    const enriched = chapters.map(ch => {
+      const siblings = categoryMap[ch.category]; // already sorted by order
+      const idx = siblings.findIndex(s => s._id.equals(ch._id));
+      const isFirst = idx === 0;
+      const prevCompleted = idx > 0 && completedIds.has(siblings[idx - 1]._id.toString());
+      const isLocked = !isFirst && !prevCompleted;
+
+      return { ...ch.toObject(), isLocked };
+    });
+
+    res.json({ success: true, count: enriched.length, chapters: enriched });
   } catch (error) {
     res.status(500).json({ success: false, message: error.message });
   }
 };
 
+// @desc    Get single chapter by ID (marks as read + awards XP)
+// @route   GET /chapters/:id
 // @desc    Get single chapter by ID (marks as read + awards XP)
 // @route   GET /chapters/:id
 const getChapter = async (req, res) => {
@@ -28,12 +55,29 @@ const getChapter = async (req, res) => {
       return res.status(404).json({ success: false, message: 'Chapter not found' });
     }
 
-    // Award XP for reading if user is authenticated
-    let xpAwarded = 0;
-    let levelUp = false;
-
+    // ── Lock check ──────────────────────────────────────────────────────────
     if (req.user) {
       const user = await User.findById(req.user.id);
+      const completedIds = new Set(user.completedChapters.map(id => id.toString()));
+
+      // Find the previous chapter in the same category by order
+      const prevChapter = await Chapter.findOne({
+        category: chapter.category,
+        order: { $lt: chapter.order },
+        isPublished: true,
+      }).sort({ order: -1 }); // closest predecessor
+
+      if (prevChapter && !completedIds.has(prevChapter._id.toString())) {
+        return res.status(403).json({
+          success: false,
+          message: 'Complete the previous chapter to unlock this one',
+          lockedBy: prevChapter._id,
+        });
+      }
+
+      // ── XP / completion logic (unchanged) ──────────────────────────────
+      let xpAwarded = 0;
+      let levelUp = false;
       const alreadyCompleted = user.completedChapters.includes(chapter._id);
 
       if (!alreadyCompleted) {
@@ -53,14 +97,12 @@ const getChapter = async (req, res) => {
 
         await user.save();
       }
+
+      return res.json({ success: true, chapter, xpAwarded, levelUp });
     }
 
-    res.json({
-      success: true,
-      chapter,
-      xpAwarded,
-      levelUp
-    });
+    // Unauthenticated — return chapter but no XP, no lock check
+    res.json({ success: true, chapter, xpAwarded: 0, levelUp: false });
   } catch (error) {
     res.status(500).json({ success: false, message: error.message });
   }
